@@ -1,0 +1,16 @@
+# modakulup.com
+
+> Türkiye'nin moda topluluğu ve stil rehberi platformu. Kombin önerileri, marka rehberleri, trend haberleri ve stil ilhamı.
+
+modakulup.com, Türkiye'de moda takipçileri için hazırlanmış bağımsız bir platform olarak yayına başlıyor. Kombin önerilerinden marka karşılaştırmalarına, trend haberlerinden bütçe dostu stil ipuçlarına kadar geniş bir yelpazede içerik sunulacaktır.
+
+## Ana Alanlar
+
+- **Kombinler**: Günlük ve etkinlik bazlı kombin önerileri
+- **Markalar**: Trendyol, LC Waikiki, Koton, Modanisa, Boyner ve diğer popüler markaların ürün rehberleri
+- **Trendler**: Sezonluk moda haberleri ve stil analizleri
+- **Rehberler**: Vücut tipine, bütçeye ve etkinliğe göre stil ipuçları
+
+## Site Durumu
+
+Site şu an lansmana hazırlık aşamasındadır. İlk içerikler önümüzdeki haftalarda yayınlanacaktır.
